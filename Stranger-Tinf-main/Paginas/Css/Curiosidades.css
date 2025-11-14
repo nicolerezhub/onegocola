@@ -1,0 +1,42 @@
+h1,h2,h3 {
+  font-family: "Sedan SC", serif;
+  color: #FFFFFF;
+}
+.logo-img{
+  max-height: 400px;   
+  width: 100%;         
+  height: auto;        
+  object-fit: contain; 
+}
+body{
+   background: linear-gradient(to bottom, #1E0707, #611B1B);
+}
+
+
+
+.hero-img {
+  height: 100%;
+  object-fit: cover; /* mantém o enquadramento bonito */
+}
+
+
+.back-text{
+
+    margin-bottom: 600px;
+    margin-left: 50px;
+
+    text-align: left;
+
+}
+
+
+.backimg{
+    background: url("../../img/starcout.png") center/cover no-repeat;
+    height: 500px;
+    width: 100%
+}
+
+
+footer{
+    width: 100%;
+}
